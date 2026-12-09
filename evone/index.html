@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>evone — 집안일을 내 일정에 맞춰</title>
+<meta name="claude:search" content="A long-scroll portfolio showcase page for the evone home appliance app, covering branding, typography, colour and app screens. Warm beige layout from a Figma design, with embedded videos that start playing when each section scrolls into view. A brand case study or design presentation page.">
+<meta name="description" content="evone 가전 관리 앱 브랜딩 · UX/UI 포트폴리오">
+<style>
+  html,body{margin:0;background:#F6F4F0}
+  .page{position:relative;width:100%;max-width:1920px;margin:0 auto;container-type:inline-size}
+  .page img{display:block;width:100%;height:auto}
+  .v{position:absolute;object-fit:cover;border-radius:calc(var(--r) * 100cqw / 1920);opacity:0;transition:opacity .4s ease;background:transparent}
+  .v.ready{opacity:1}
+  .soft{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+</style>
+</head>
+<body>
+  <main class="page">
+    <img src="assets/img/s00.jpg" alt="" width="1920" height="2425" decoding="async">
+    <img src="assets/img/s01.jpg" alt="" width="1920" height="2425" decoding="async">
+    <img src="assets/img/s02.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s03.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s04.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s05.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s06.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s07.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s08.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s09.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s10.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
+    <img src="assets/img/s11.jpg" alt="" width="1920" height="2418" loading="lazy" decoding="async">
+    <video class="v" src="assets/video/hero.mp4" muted loop playsinline preload="auto" style="left:0.0000%;top:0.0000%;width:100.0000%;height:4.1522%;--r:0"></video>
+    <video class="v" src="assets/video/logo-draw.mp4" muted loop playsinline preload="none" style="left:2.0833%;top:33.9360%;width:95.8333%;height:3.7122%;--r:10"></video>
+    <video class="v" src="assets/video/logo-to-widget.mp4" muted loop playsinline preload="none" style="left:50.5208%;top:58.9729%;width:47.3958%;height:3.7122%;--r:10"></video>
+    <video class="v" src="assets/video/onboarding.mp4" muted loop playsinline preload="none" style="left:58.6979%;top:66.8099%;width:31.0417%;height:3.7122%;--r:0"></video>
+    <video class="v soft" src="assets/video/robot.mp4" muted loop playsinline preload="none" style="left:63.2831%;top:74.2757%;width:26.6453%;height:3.5032%;--r:0"></video>
+    <video class="v soft" src="assets/video/washer.mp4" muted loop playsinline preload="none" style="left:10.0019%;top:78.9160%;width:26.6453%;height:3.5032%;--r:0"></video>
+    <video class="v" src="assets/video/reservation.mp4" muted loop playsinline preload="none" style="left:8.1771%;top:83.5768%;width:30.5729%;height:3.6538%;--r:0"></video>
+    <video class="v" src="assets/video/care.mp4" muted loop playsinline preload="none" style="clip-path:inset(0 2.6% 0 0);left:41.7188%;top:87.6465%;width:30.2083%;height:3.6091%;--r:0"></video>
+    <video class="v" src="assets/video/mypage.mp4" muted loop playsinline preload="none" style="left:12.8646%;top:91.9740%;width:30.6250%;height:3.6572%;--r:0"></video>
+  </main>
+<script>
+  const vids=[...document.querySelectorAll('.v')];
+  vids.forEach(v=>{ v.addEventListener('playing',()=>v.classList.add('ready')); });
+  const io=new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      const v=e.target;
+      if(e.isIntersecting){
+        if(v.preload!=='auto') v.preload='auto';
+        try{ v.currentTime=0; }catch(_){}
+        const p=v.play(); if(p&&p.catch) p.catch(()=>{});
+      } else { v.pause(); }
+    });
+  },{threshold:0.35});
+  vids.forEach(v=>io.observe(v));
+</script>
+</body>
+</html>
