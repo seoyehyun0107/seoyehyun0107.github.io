@@ -6,29 +6,153 @@
 <title>BEST FOR BESTIE — Cesar Brand Campaign</title>
 <meta name="description" content="BEST FOR BESTIE · 시저 브랜드 캠페인 · 경험디자인 포트폴리오">
 <link href="../00 source/favicon.png" rel="icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400&family=Noto+Sans:ital,wght@0,400;1,400&family=Noto+Sans+KR:wght@400&display=swap">
 <style>
-  html,body{margin:0;background:#fff}
-  .page{position:relative;width:100%;max-width:1920px;margin:0 auto}
-  .page img{display:block;width:100%;height:auto}
-  .v{position:absolute;object-fit:cover;opacity:0;transition:opacity .4s ease;background:transparent}
+  html,body{margin:0;background:#fff;-webkit-font-smoothing:antialiased}
+  .page{width:100%;max-width:1920px;margin:0 auto;container-type:inline-size;--u:calc(100cqw / 1920)}
+  .im{position:relative}
+  .im img{display:block;width:100%;height:auto}
+  .tx{position:relative;background:#fff}
+  .tt{position:absolute;margin:0;color:#000}
+  .rule{position:absolute;height:1px;background:#4c4c4c}
+  .rule.brown{background:#543008}
+  .cap{font:400 calc(16.4 * var(--u))/calc(22.14 * var(--u)) 'Zalando Sans Expanded',sans-serif;letter-spacing:calc(-0.33 * var(--u));color:rgba(0,0,0,.5)}
+  .title{font:400 calc(37.49 * var(--u))/calc(46.86 * var(--u)) 'Zalando Sans Expanded',sans-serif;letter-spacing:calc(-1.5 * var(--u))}
+  .label{font:400 calc(14 * var(--u))/calc(18.98 * var(--u)) 'Zalando Sans Expanded',sans-serif;letter-spacing:calc(-0.28 * var(--u));color:rgba(0,0,0,.8)}
+  .value{font:400 calc(16 * var(--u))/calc(22.14 * var(--u)) 'Zalando Sans Expanded',sans-serif;letter-spacing:calc(-0.33 * var(--u))}
+  .value.tight{letter-spacing:calc(-0.63 * var(--u))}
+  .head{font:400 calc(22.5 * var(--u))/calc(34.3 * var(--u)) 'Zalando Sans Expanded',sans-serif}
+  .body{font:400 calc(16 * var(--u))/1.5 'Noto Sans','Noto Sans KR',sans-serif;letter-spacing:-0.015em;word-break:keep-all}
+  .body.itl{font-style:italic}
+  .body.small{font-size:calc(15 * var(--u))}
+  .v{position:absolute;object-fit:cover;opacity:0;transition:opacity .4s ease}
   .v.ready{opacity:1}
+  @media (max-width:820px){
+    .tx{height:auto!important;padding:44px 22px 36px;display:flex;flex-direction:column;gap:14px}
+    .tx .tt,.tx .rule{position:static!important;width:auto!important;white-space:normal!important}
+    .cap{font-size:11px;line-height:1.4;letter-spacing:0}
+    .title{font-size:26px;line-height:1.2;letter-spacing:-.02em}
+    .label{font-size:11px;line-height:1.4;letter-spacing:0;margin-top:6px!important}
+    .value{font-size:14px;line-height:1.45;letter-spacing:0!important}
+    .head{font-size:19px;line-height:1.4}
+    .body{font-size:14.5px}
+    .body.small{font-size:13px}
+  }
 </style>
 </head>
 <body>
   <main class="page">
-    <img src="assets/img/s00.jpg" alt="" width="1920" height="2400" decoding="async">
-    <img src="assets/img/s01.jpg" alt="" width="1920" height="2400" decoding="async">
-    <img src="assets/img/s02.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s03.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s04.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s05.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s06.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s07.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s08.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s09.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s10.jpg" alt="" width="1920" height="2400" loading="lazy" decoding="async">
-    <img src="assets/img/s11.jpg" alt="" width="1920" height="398" loading="lazy" decoding="async">
-    <video class="v" src="assets/video/hero.mp4" muted loop playsinline preload="auto" style="left:0;top:0;width:100%;height:4.5078%"></video>
+    <section class="im">
+      <img src="assets/img/s00.webp" alt="" width="1920" height="1208" decoding="async">
+      <video class="v" src="assets/video/hero.mp4" muted loop playsinline preload="auto" style="left:0;top:0;width:100%;height:calc(1208 * var(--u))"></video>
+    </section>
+    <section class="tx" style="height:calc(288 * var(--u))">
+      <p class="tt cap" style="left:calc(195 * var(--u));top:calc(100 * var(--u));white-space:nowrap">EXPERIENCE DESIGN · BRAND CAMPAIGN</p>
+      <p class="tt title" style="left:calc(195 * var(--u));top:calc(141 * var(--u));white-space:nowrap">BEST FOR BESTIE</p>
+    </section>
+    <section class="tx" style="height:calc(776 * var(--u))">
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(100 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(128 * var(--u));width:calc(135 * var(--u))">BRAND</p>
+      <p class="tt value" style="left:calc(350 * var(--u));top:calc(126 * var(--u));width:calc(445 * var(--u))">Cesar</p>
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(171 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(199 * var(--u));width:calc(135 * var(--u))">CATEGORY</p>
+      <p class="tt value" style="left:calc(350 * var(--u));top:calc(197 * var(--u));width:calc(445 * var(--u))">Experience Design · Brand Campaign</p>
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(242 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(270 * var(--u));width:calc(135 * var(--u))">SCOPE</p>
+      <p class="tt value tight" style="left:calc(350 * var(--u));top:calc(268 * var(--u));width:calc(445 * var(--u))">Visual Identity, Packaging, Posters, Social Media, Web &amp; App, Pop-up Store</p>
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(335 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(363 * var(--u));width:calc(135 * var(--u))">DESIGN OUTPUTS</p>
+      <p class="tt value" style="left:calc(350 * var(--u));top:calc(361 * var(--u));width:calc(445 * var(--u))">Campaign Graphics, Westie Character, Packaging &amp; Goods, Digital and Retail Applications</p>
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(428 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(456 * var(--u));width:calc(135 * var(--u))">PROJECT PERIOD</p>
+      <p class="tt value" style="left:calc(350 * var(--u));top:calc(454 * var(--u));width:calc(445 * var(--u))">2026.09–12</p>
+      <i class="rule" style="left:calc(195 * var(--u));top:calc(516 * var(--u));width:calc(600 * var(--u))"></i>
+      <p class="tt label" style="left:calc(195 * var(--u));top:calc(544 * var(--u));width:calc(135 * var(--u))">CAMPAIGN THEME</p>
+      <p class="tt value" style="left:calc(350 * var(--u));top:calc(542 * var(--u));width:calc(445 * var(--u))">Good Ingredients for Your Best Friend</p>
+      <p class="tt body itl" style="left:calc(970 * var(--u));top:calc(100 * var(--u));width:calc(755 * var(--u))">BEST FOR BESTIE is a campaign concept for Cesar inspired by the care that goes into choosing a good meal for a dog. It presents quality ingredients through a playful Westie, rounded lettering, and a warm palette. The same visual language carries from products and packaging to digital media and a pop-up store.</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(276 * var(--u));width:calc(755 * var(--u))">‘BEST FOR BESTIE’는 가장 가까운 친구인 반려견에게 좋은 재료로 만든 한 끼를 챙겨주고 싶은 마음을 담은 시저의 캠페인입니다. 밥시간을 앞둔 웨스티의 설렘을 캐릭터와 둥근 레터링으로 표현하고, 그 그래픽을 패키지부터 디지털 화면과 팝업 매장까지 확장했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s01.webp" alt="" width="1920" height="1140" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Campaign Concept</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">A good meal is one way to care for your best friend. The delivery box carries that idea into the moment of receiving and opening a package.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">반려견에게 좋은 재료를 담은 한 끼를 챙겨주는 마음에서 출발했습니다. 배송 박스에 캠페인 그래픽을 적용해, 상자를 받는 순간부터 반려견을 위한 선물처럼 느껴지도록 했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s02.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s03.webp" alt="" width="1920" height="833" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Westie Character</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Pointed ears and a white coat give the Westie a recognizable silhouette. Six poses capture the anticipation and playfulness of mealtime.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">시저의 웨스티를 뾰족한 귀와 흰 털이 드러나는 실루엣으로 단순화했습니다. 몸을 낮추거나 몸을 쭉 펴는 등 여섯 가지 자세로 밥시간을 앞둔 설렘을 담았습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s04.webp" alt="" width="1920" height="1140" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Color &amp; Typography</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Soft blues highlight the white Westie. Ivory and brown evoke the warmth of mealtime. The identity pairs rounded campaign lettering with the clean forms of Hanken Grotesk.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">하늘색 위로 웨스티의 흰 털이 또렷하게 보이도록 하고, 아이보리와 브라운으로 식탁의 따뜻함을 더했습니다. 로고의 굵고 둥근 레터링에 Hanken Grotesk의 간결한 글자 형태를 조합했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s05.webp" alt="" width="1920" height="1140" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Packaging &amp; Goods</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Each recipe has its own pack color, so products are easy to tell apart. The logo and ingredient photo stay in the same position, so the packs read as one family when placed side by side. The Westie and campaign lettering carry across stickers and shopping bags.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">레시피마다 패키지 색을 달리해 제품을 구분하고, 로고와 원재료 사진의 위치는 고정해 나란히 놓았을 때 하나의 제품군으로 읽히도록 했습니다. 쇼핑백과 스티커에는 웨스티와 캠페인 레터링을 반복해 구매 후에도 캠페인의 인상이 이어지도록 했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s06.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s07.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s08.webp" alt="" width="1920" height="1360" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Poster Series</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Product photography, ingredient imagery, and bold campaign lettering give each poster a distinct focal point while keeping the series recognizable.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">포스터마다 제품, 원재료, 캠페인 레터링 중 한 요소에 시선이 먼저 가도록 구성했습니다. 웨스티와 브랜드 컬러를 반복해 서로 다른 장면도 하나의 시리즈로 묶었습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s09.webp" alt="" width="1920" height="1140" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Social Media</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Product images and Westie graphics bring variety to the feed. In the 3-column grid, character, product and ingredient shots alternate so each post feels different, while the campaign colors repeat across the whole grid.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">SNS에는 제품 사진과 웨스티 그래픽을 함께 활용했습니다. 3열 피드에서 캐릭터, 제품, 원재료 컷을 번갈아 배치해 게시물마다 변화를 주고, 그리드 전체에서는 캠페인 컬러가 반복되어 같은 분위기로 이어지도록 했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s10.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s11.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s12.webp" alt="" width="1920" height="220" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Web &amp; App</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">On the first screen, the Westie sits right above the SHOP NOW button, leading visitors from the campaign story into product browsing. Product cards keep each pack’s color for quick recognition, and desktop and mobile follow the same order.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">첫 화면에서는 웨스티와 SHOP NOW 버튼을 가까이 배치해 캠페인 소개에서 상품 탐색으로 자연스럽게 이어지도록 했습니다. 상품 카드에는 패키지 색을 그대로 살려 제품을 빠르게 구분할 수 있게 했고, 데스크톱과 모바일에서 같은 순서로 정보를 볼 수 있도록 했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s13.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s14.webp" alt="" width="1920" height="1773" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(444 * var(--u))">
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">Pop-up Store</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">The storefront brings the campaign into the street. Inside, coordinated graphics, packaging, and goods extend the experience through the visit.</p>
+      <p class="tt body" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">매장 외관에는 캠페인 컬러와 사인을 적용해 거리에서도 시저 팝업을 알아볼 수 있도록 했습니다. 내부에서는 패키지와 굿즈를 같은 그래픽으로 연결해 매장에 들어선 뒤에도 캠페인의 분위기가 이어지도록 했습니다.</p>
+    </section>
+    <section class="im">
+      <img src="assets/img/s15.webp" alt="" width="1920" height="1600" loading="lazy" decoding="async">
+      <img src="assets/img/s16.webp" alt="" width="1920" height="680" loading="lazy" decoding="async">
+    </section>
+    <section class="tx" style="height:calc(348 * var(--u))">
+      <i class="rule brown" style="left:calc(195 * var(--u));top:calc(110 * var(--u));width:calc(1530 * var(--u))"></i>
+      <p class="tt head" style="left:calc(195 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">BEST FOR BESTIE</p>
+      <p class="tt body" style="left:calc(970 * var(--u));top:calc(150 * var(--u));width:calc(445 * var(--u))">© 2026 Experience Design<br>Kaywon University of Art &amp; Design</p>
+      <p class="tt body small" style="left:calc(1435 * var(--u));top:calc(150 * var(--u));width:calc(340 * var(--u))">Non-commercial student concept project.<br>Cesar is a trademark of Mars, Incorporated.</p>
+    </section>
   </main>
 <script>
   const vids=[...document.querySelectorAll('.v')];
