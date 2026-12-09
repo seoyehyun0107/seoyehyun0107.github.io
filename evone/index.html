@@ -4,55 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>evone — 집안일을 내 일정에 맞춰</title>
-<meta name="claude:search" content="A long-scroll portfolio showcase page for the evone home appliance app, covering branding, typography, colour and app screens. Warm beige layout from a Figma design, with embedded videos that start playing when each section scrolls into view. A brand case study or design presentation page.">
-<meta name="description" content="evone 가전 관리 앱 브랜딩 · UX/UI 포트폴리오">
+<meta name="claude:search" content="A long-scroll portfolio showcase page for the evone home appliance app, covering branding, typography, colour and app screens. Warm beige layout from a Figma design, with embedded videos that start playing when each section scrolls into view, and a row of app screens where tapping a phone shows what that screen does. A brand case study or design presentation page.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400&display=swap">
 <style>
-  html,body{margin:0;background:#F6F4F0}
-  .page{position:relative;width:100%;max-width:1920px;margin:0 auto;container-type:inline-size}
-  .page img{display:block;width:100%;height:auto}
-  .v{position:absolute;object-fit:cover;border-radius:calc(var(--r) * 100cqw / 1920);opacity:0;transition:opacity .4s ease;background:transparent}
+  html,body{margin:0;background:#fff}
+  .page{width:100%;max-width:1920px;margin:0 auto;container-type:inline-size}
+  .blk{position:relative}
+  .blk img{display:block;width:100%;height:auto}
+  .v{position:absolute;object-fit:cover;border-radius:calc(var(--r) * 100cqw / 1920);opacity:0;transition:opacity .4s ease}
   .v.ready{opacity:1}
-  .soft{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+  .tag{position:absolute;left:calc(80 * 100cqw / 1920);top:calc(1080 / 20547 * 100%);display:flex;gap:calc(70 * 100cqw / 1920);font:400 calc(26 * 100cqw / 1920)/1 Outfit,system-ui,sans-serif;color:#fff;letter-spacing:.005em;z-index:2;pointer-events:none;text-shadow:0 1px 12px rgba(0,0,0,.18)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
   <main class="page">
-    <img src="assets/img/s00.jpg" alt="" width="1920" height="2425" decoding="async">
-    <img src="assets/img/s01.jpg" alt="" width="1920" height="2425" decoding="async">
-    <img src="assets/img/s02.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s03.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s04.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s05.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s06.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s07.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s08.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s09.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s10.jpg" alt="" width="1920" height="2425" loading="lazy" decoding="async">
-    <img src="assets/img/s11.jpg" alt="" width="1920" height="2418" loading="lazy" decoding="async">
-    <video class="v" src="assets/video/hero.mp4" muted loop playsinline preload="auto" style="left:0.0000%;top:0.0000%;width:100.0000%;height:4.1522%;--r:0"></video>
-    <video class="v" src="assets/video/logo-draw.mp4" muted loop playsinline preload="none" style="left:2.0833%;top:33.9360%;width:95.8333%;height:3.7122%;--r:10"></video>
-    <video class="v" src="assets/video/logo-to-widget.mp4" muted loop playsinline preload="none" style="left:50.5208%;top:58.9729%;width:47.3958%;height:3.7122%;--r:10"></video>
-    <video class="v" src="assets/video/onboarding.mp4" muted loop playsinline preload="none" style="left:58.6979%;top:66.8099%;width:31.0417%;height:3.7122%;--r:0"></video>
-    <video class="v soft" src="assets/video/robot.mp4" muted loop playsinline preload="none" style="left:63.2831%;top:74.2757%;width:26.6453%;height:3.5032%;--r:0"></video>
-    <video class="v soft" src="assets/video/washer.mp4" muted loop playsinline preload="none" style="left:10.0019%;top:78.9160%;width:26.6453%;height:3.5032%;--r:0"></video>
-    <video class="v" src="assets/video/reservation.mp4" muted loop playsinline preload="none" style="left:8.1771%;top:83.5768%;width:30.5729%;height:3.6538%;--r:0"></video>
-    <video class="v" src="assets/video/care.mp4" muted loop playsinline preload="none" style="clip-path:inset(0 2.6% 0 0);left:41.7188%;top:87.6465%;width:30.2083%;height:3.6091%;--r:0"></video>
-    <video class="v" src="assets/video/mypage.mp4" muted loop playsinline preload="none" style="left:12.8646%;top:91.9740%;width:30.6250%;height:3.6572%;--r:0"></video>
+    <div class="blk">
+      <img src="assets/img/a00.jpg" alt="" width="1920" height="2283" decoding="async">
+      <img src="assets/img/a01.jpg" alt="" width="1920" height="2283" decoding="async">
+      <img src="assets/img/a02.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a03.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a04.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a05.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a06.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a07.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <img src="assets/img/a08.jpg" alt="" width="1920" height="2283" loading="lazy" decoding="async">
+      <div class="tag"><span>Seoyehyun</span><span>Interaction Design 2026</span></div>
+      <video class="v" src="assets/video/hero.mp4" muted loop playsinline preload="auto" style="left:0.0000%;top:0.0000%;width:100.0000%;height:5.8792%;--r:0"></video>
+      <video class="v" src="assets/video/logo-draw.mp4" muted loop playsinline preload="none" style="left:2.0833%;top:48.0508%;width:95.8333%;height:5.2562%;--r:10"></video>
+      <video class="v" src="assets/video/logo-to-widget.mp4" muted loop playsinline preload="none" style="left:50.5208%;top:83.5012%;width:47.3958%;height:5.2562%;--r:10"></video>
+      <video class="v" src="assets/video/onboarding.mp4" muted loop playsinline preload="none" style="left:58.6979%;top:94.5978%;width:31.0417%;height:5.2562%;--r:0"></video>
+    </div>
+
+    <style>
+      .scr{--u:calc(100cqw / 1920);padding:calc(46*var(--u)) calc(40*var(--u)) calc(30*var(--u));font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;color:#1d1d1b;-webkit-font-smoothing:antialiased}
+      .scr .pn{background:#F5F4F0;border-radius:calc(10*var(--u));padding:calc(110*var(--u)) calc(155*var(--u)) calc(120*var(--u))}
+      .scr .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:calc(40*var(--u))}
+      .scr h2{margin:0;font-size:max(15px,calc(30*var(--u)));font-weight:700;letter-spacing:-.02em}
+      .scr .hint{margin:calc(12*var(--u)) 0 0;font-size:max(11px,calc(16*var(--u)));color:#8b8780}
+      .scr .row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:calc(34*var(--u));margin-top:calc(70*var(--u));align-items:end}
+      .scr .ph{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:calc(18*var(--u));opacity:.5;transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+      .scr .ph:hover{opacity:.85}
+      .scr .ph.on{opacity:1;transform:translateY(calc(-16*var(--u)))}
+      .scr .ph:focus-visible .fr{outline:2px solid #8a7a66;outline-offset:4px}
+      .scr .fr{position:relative;display:block;width:100%;aspect-ratio:422/894;border-radius:14% / 6.6%;overflow:hidden;background:#141414;box-shadow:0 calc(18*var(--u)) calc(40*var(--u)) calc(-12*var(--u)) rgba(60,45,30,.28)}
+      .scr .fr>*{position:absolute;display:block;object-fit:fill}
+      .scr .lb{font-size:max(10px,calc(15*var(--u)));font-weight:500;color:#5f5b57;white-space:nowrap}
+      .scr .ph.on .lb{color:#1d1d1b;font-weight:700}
+      .scr .ds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(60*var(--u));margin-top:calc(80*var(--u));padding-top:calc(44*var(--u));border-top:1px solid #dcd8d1;min-height:calc(170*var(--u))}
+      .scr .ds h3{margin:0 0 calc(16*var(--u));font-size:max(14px,calc(24*var(--u)));font-weight:700;letter-spacing:-.02em}
+      .scr .ko{margin:0;font-size:max(12px,calc(18*var(--u)));line-height:1.6;font-weight:500;max-width:34em}
+      .scr .en{margin:calc(56*var(--u)) 0 0;font-size:max(11px,calc(16*var(--u)));line-height:1.55;color:#8b8780;max-width:30em}
+      .scr .ds>*{transition:opacity .25s}
+      .scr .ds.fade>*{opacity:0}
+    </style>
+    <section class="scr" aria-label="앱 화면 소개">
+      <div class="pn">
+        <div class="hd">
+          <div>
+            <h2>App Screens</h2>
+            <p class="hint">화면을 눌러 어떤 화면인지 확인해 보세요. · Tap a screen to see what it does.</p>
+          </div>
+        </div>
+        <div class="row" id="row">
+          <button class="ph on" data-i="0" aria-label="홈 화면 설명 보기" aria-pressed="true">
+            <span class="fr"><img src="assets/screens/home.jpg" alt="" loading="lazy" decoding="async" style="left:0;top:0;width:100%;height:100%"></span>
+            <span class="lb">홈</span>
+          </button>
+          <button class="ph" data-i="1" aria-label="로봇청소기 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><video src="assets/video/robot.mp4" poster="assets/screens/robot-poster.jpg" muted loop playsinline preload="none" style="left:-10.759%;top:-3.955%;width:121.519%;height:114.179%"></video></span>
+            <span class="lb">로봇청소기</span>
+          </button>
+          <button class="ph" data-i="2" aria-label="세탁기 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><video src="assets/video/washer.mp4" poster="assets/screens/washer-poster.jpg" muted loop playsinline preload="none" style="left:-10.759%;top:-3.955%;width:121.519%;height:114.179%"></video></span>
+            <span class="lb">세탁기</span>
+          </button>
+          <button class="ph" data-i="3" aria-label="알림 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><img src="assets/screens/alert.jpg" alt="" loading="lazy" decoding="async" style="left:0;top:0;width:100%;height:100%"></span>
+            <span class="lb">알림</span>
+          </button>
+          <button class="ph" data-i="4" aria-label="예약 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><video src="assets/video/reservation.mp4" poster="assets/screens/reservation-poster.jpg" muted loop playsinline preload="none" style="left:-19.018%;top:-5.644%;width:138.037%;height:117.945%"></video></span>
+            <span class="lb">예약</span>
+          </button>
+          <button class="ph" data-i="5" aria-label="기기 관리 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><video src="assets/video/care.mp4" poster="assets/screens/care-poster.jpg" muted loop playsinline preload="none" style="left:-19.018%;top:-5.644%;width:138.037%;height:117.945%"></video></span>
+            <span class="lb">기기 관리</span>
+          </button>
+          <button class="ph" data-i="6" aria-label="마이페이지 화면 설명 보기" aria-pressed="false">
+            <span class="fr"><video src="assets/video/mypage.mp4" poster="assets/screens/mypage-poster.jpg" muted loop playsinline preload="none" style="left:-19.018%;top:-5.644%;width:138.037%;height:117.945%"></video></span>
+            <span class="lb">마이페이지</span>
+          </button>
+        </div>
+        <div class="ds" id="ds" aria-live="polite">
+          <div><h3 id="dt">홈</h3><p class="ko" id="dk">홈에서는 가전 사진과 작동 상태가 카드로 표시되어, 지금 어떤 기기가 작동 중인지 한눈에 확인하고 카드를 눌러 상세 화면으로 이동할 수 있습니다.</p></div>
+          <div><p class="en" id="de">Appliance cards show what is running at a glance. Tap a card to open the device controls.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="blk">
+      <img src="assets/img/b00.jpg" alt="" width="1920" height="1140" loading="lazy" decoding="async">
+    </div>
   </main>
 <script>
+{
+  const D=[{"t": "홈", "ko": "홈에서는 가전 사진과 작동 상태가 카드로 표시되어, 지금 어떤 기기가 작동 중인지 한눈에 확인하고 카드를 눌러 상세 화면으로 이동할 수 있습니다.", "en": "Appliance cards show what is running at a glance. Tap a card to open the device controls."}, {"t": "로봇청소기", "ko": "로봇청소기 상세 화면에서는 지도에 청소 공간이 표시되어, 어느 공간을 청소할지 확인하고 하단의 버튼으로 바로 청소를 시작할 수 있습니다.", "en": "Check the cleaning area on the map, then start cleaning with the button below."}, {"t": "기기 상태와 알림", "ko": "세탁기 상세 화면에서는 진행 단계와 남은 시간을 확인할 수 있습니다. 기기에서 온 알림은 알림 화면에 모여 있어, 이전 알림도 한곳에서 다시 확인할 수 있습니다.", "en": "Check the wash cycle and time remaining, or review appliance updates in Notifications."}, {"t": "기기 상태와 알림", "ko": "세탁기 상세 화면에서는 진행 단계와 남은 시간을 확인할 수 있습니다. 기기에서 온 알림은 알림 화면에 모여 있어, 이전 알림도 한곳에서 다시 확인할 수 있습니다.", "en": "Check the wash cycle and time remaining, or review appliance updates in Notifications."}, {"t": "예약", "ko": "예약 화면에서는 기기와 날짜, 시간을 한 화면에서 확인할 수 있어, 원하는 시간에 집안일을 시작하도록 설정하고 예약 내용을 저장 전에 확인할 수 있습니다.", "en": "Choose an appliance, date, and time, then review the schedule before saving."}, {"t": "기기 관리", "ko": "관리 화면에서는 손질이 필요한 기기와 관련 가이드를 확인할 수 있습니다. 먼지통 비우기처럼 단계가 있는 작업은 순서대로 따라 하고, 끝낸 단계에 체크할 수 있습니다.", "en": "Open a care guide and check off each step as you complete it."}, {"t": "마이페이지", "ko": "마이페이지에서는 프로필과 연결된 기기, 앱 설정이 항목별로 정리되어 있어, 필요한 설정을 찾아 바로 확인하거나 변경할 수 있습니다.", "en": "Find your profile, connected appliances, and app settings in one place."}];
+  /* scroll-triggered videos in the image sections */
   const vids=[...document.querySelectorAll('.v')];
-  vids.forEach(v=>{ v.addEventListener('playing',()=>v.classList.add('ready')); });
-  const io=new IntersectionObserver(es=>{
-    es.forEach(e=>{
-      const v=e.target;
-      if(e.isIntersecting){
-        if(v.preload!=='auto') v.preload='auto';
-        try{ v.currentTime=0; }catch(_){}
-        const p=v.play(); if(p&&p.catch) p.catch(()=>{});
-      } else { v.pause(); }
-    });
-  },{threshold:0.35});
+  vids.forEach(v=>v.addEventListener('playing',()=>v.classList.add('ready')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    const v=e.target;
+    if(e.isIntersecting){ if(v.preload!=='auto') v.preload='auto'; try{v.currentTime=0}catch(_){} const p=v.play(); if(p&&p.catch)p.catch(()=>{}); }
+    else v.pause();
+  }),{threshold:.35});
   vids.forEach(v=>io.observe(v));
+
+  /* app screens: tap to show description */
+  const row=document.getElementById('row'), ds=document.getElementById('ds');
+  const btns=[...row.querySelectorAll('.ph')];
+  let cur=0, inView=false;
+  const playCur=()=>{
+    btns.forEach((b,i)=>{ const v=b.querySelector('video'); if(!v) return;
+      if(i===cur && inView){ v.preload='auto'; try{v.currentTime=0}catch(_){} const p=v.play(); if(p&&p.catch)p.catch(()=>{}); }
+      else { v.pause(); } });
+  };
+  const select=i=>{
+    if(i===cur) return;
+    cur=i;
+    btns.forEach((b,j)=>{ b.classList.toggle('on',j===i); b.setAttribute('aria-pressed',j===i?'true':'false'); });
+    ds.classList.add('fade');
+    setTimeout(()=>{
+      document.getElementById('dt').textContent=D[i].t;
+      document.getElementById('dk').textContent=D[i].ko;
+      document.getElementById('de').textContent=D[i].en;
+      ds.classList.remove('fade');
+    },180);
+    playCur();
+  };
+  btns.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
+  row.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ const n=(cur+(e.key==='ArrowRight'?1:-1)+btns.length)%btns.length; select(n); btns[n].focus(); e.preventDefault(); }
+  });
+  new IntersectionObserver(es=>{ inView=es[0].isIntersecting; playCur(); },{threshold:.3}).observe(row);
+}
 </script>
 </body>
 </html>
